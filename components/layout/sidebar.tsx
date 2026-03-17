@@ -43,7 +43,7 @@ export function Sidebar() {
                 <Leaf className="w-5 h-5 text-white" />
               </div>
               <div>
-                <h1 className="font-semibold text-gray-900">SustainabilityOS</h1>
+                <h1 className="font-semibold text-gray-900">TCS Envirozone™</h1>
                 <p className="text-xs text-gray-500">Compliance Intelligence</p>
               </div>
             </div>
