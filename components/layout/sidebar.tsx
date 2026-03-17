@@ -44,7 +44,7 @@ export function Sidebar() {
               </div>
               <div>
                 <h1 className="font-semibold text-gray-900">TCS Envirozone™</h1>
-                <p className="text-xs text-gray-500">Compliance Intelligence</p>
+                <p className="text-xs text-gray-500">Compliance Intelligence by Rahul</p>
               </div>
             </div>
             <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} className="lg:hidden">
