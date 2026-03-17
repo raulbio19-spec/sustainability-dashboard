@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
-import { Home, Factory, AlertTriangle, Users, Target, Code, Menu, X, Leaf } from 'lucide-react'
+import { Home, Factory, AlertTriangle, Users, Target, Code, Menu, X, Leaf, Database } from 'lucide-react'
 
 const navigation = [
   { name: 'Executive Dashboard', href: '/', icon: Home },
@@ -14,6 +14,7 @@ const navigation = [
   { name: 'Board Initiatives', href: '/board', icon: Users },
   { name: 'ESG Goals', href: '/goals', icon: Target },
   { name: 'Compliance Engine', href: '/compliance', icon: Code },
+  { name: 'Data Repository', href: '/data-repository', icon: Database },
 ]
 
 export function Sidebar() {
